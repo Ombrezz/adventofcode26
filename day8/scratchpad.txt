@@ -1,0 +1,208 @@
+Step 1:
+abcde
+^    v
+abcdea
+
+Step 2:
+abcdea
+ ^^   vv
+abcdeacb
+
+Step 3:
+abcdeacb
+  ^^^   vvv
+abcdeacbedc
+
+Step 4:
+abcdeacbedc
+   ^^^^    vvvv
+abcdeacbedccaed
+
+Step 5:
+abcdeacbedccaed
+    ^^^^^      vvvvv
+abcdeacbedccaedebcae
+
+Step 6:
+abcdeacbedccaedebcae
+     ^^^^^^         vvvvvv
+abcdeacbedccaedebcaecdebca
+
+Step 7:
+abcdeacbedccaedebcaecdebca
+      ^^^^^^^             vvvvvvv
+abcdeacbedccaedebcaecdebcaaccdebc
+
+Step 8:
+abcdeacbedccaedebcaecdebcaaccdebc
+       ^^^^^^^^                  vvvvvvvv
+abcdeacbedccaedebcaecdebcaaccdebcdeaccdeb
+
+Step 9:
+abcdeacbedccaedebcaecdebcaaccdebcdeaccdeb
+        ^^^^^^^^^                        vvvvvvvvv
+abcdeacbedccaedebcaecdebcaaccdebcdeaccdebbedeaccde
+
+Step 10:
+abcdeacbedccaedebcaecdebcaaccdebcdeaccdebbedeaccde 10
+         ^^^^^^^^^^                               vvvvvvvvvv 60
+abcdeacbedccaedebcaecdebcaaccdebcdeaccdebbedeaccdeacbedeaccd
+
+Step 11:
+abcdeacbedccaedebcaecdebcaaccdebcdeaccdebbedeaccdeacbedeaccd 11
+          ^^^^^^^^^^^                                       vvvvvvvvvvv 71
+abcdeacbedccaedebcaecdebcaaccdebcdeaccdebbedeaccdeacbedeaccdceacbedeacc
+
+
+6 -> 1 X
+6 -> 1 O
+1 2
+abcdea
+7 -> 2 X
+7 -> 2 O
+8 -> 3 X
+8 -> 3 O
+2 4
+abcdeabc
+9 -> 3 X
+9 -> 3 O
+10 -> 4 X
+10 -> 4 O
+11 -> 5 X
+11 -> 5 O
+3 6
+abcdeabccde
+12 -> 4 X
+12 -> 4 O
+13 -> 5 X
+13 -> 5 O
+14 -> 6 X
+14 -> 6 O
+15 -> 7 X
+15 -> 7 O
+4 8
+abcdeabccdedeab
+16 -> 5 X
+16 -> 5 O
+17 -> 6 X
+17 -> 6 O
+18 -> 7 X
+18 -> 7 O
+19 -> 8 X
+19 -> 8 O
+20 -> 9 X
+20 -> 9 O
+5 10
+abcdeabccdedeabeabcc
+21 -> 6 X
+21 -> 6 O
+22 -> 7 X
+22 -> 7 O
+23 -> 8 X
+23 -> 8 O
+24 -> 9 X
+24 -> 9 O
+25 -> 10 X
+25 -> 10 O
+26 -> 11 X
+26 -> 11 O
+6 12
+abcdeabccdedeabeabccabccde
+27 -> 7 X
+27 -> 7 O
+28 -> 8 X
+28 -> 8 O
+29 -> 9 X
+29 -> 9 O
+30 -> 10 X
+30 -> 10 O
+31 -> 11 X
+31 -> 11 O
+32 -> 12 X
+32 -> 12 O
+33 -> 13 X
+33 -> 13 O
+7 14
+abcdeabccdedeabeabccabccdebccdede
+34 -> 8 X
+34 -> 8 O
+35 -> 9 X
+35 -> 9 O
+36 -> 10 X
+36 -> 10 O
+37 -> 11 X
+37 -> 11 O
+38 -> 12 X
+38 -> 12 O
+39 -> 13 X
+39 -> 13 O
+40 -> 14 X
+40 -> 14 O
+41 -> 15 X
+41 -> 15 O
+8 16
+abcdeabccdedeabeabccabccdebccdedeccdedeab
+42 -> 9 X
+42 -> 9 O
+43 -> 10 X
+43 -> 10 O
+44 -> 11 X
+44 -> 11 O
+45 -> 12 X
+45 -> 12 O
+46 -> 13 X
+46 -> 13 O
+47 -> 14 X
+47 -> 14 O
+48 -> 15 X
+48 -> 15 O
+49 -> 16 X
+49 -> 16 O
+50 -> 17 X
+50 -> 17 O
+9 18
+abcdeabccdedeabeabccabccdebccdedeccdedeabcdedeabea
+51 -> 10 X
+51 -> 10 O
+52 -> 11 X
+52 -> 11 O
+53 -> 12 X
+53 -> 12 O
+54 -> 13 X
+54 -> 13 O
+55 -> 14 X
+55 -> 14 O
+56 -> 15 X
+56 -> 15 O
+57 -> 16 X
+57 -> 16 O
+58 -> 17 X
+58 -> 17 O
+59 -> 18 X
+59 -> 18 O
+60 -> 19 X
+60 -> 19 O
+10 20
+abcdeabccdedeabeabccabccdebccdedeccdedeabcdedeabeadedeabeabc
+61 -> 11 X
+61 -> 11 O
+62 -> 12 X
+62 -> 12 O
+63 -> 13 X
+63 -> 13 O
+64 -> 14 X
+64 -> 14 O
+65 -> 15 X
+65 -> 15 O
+66 -> 16 X
+66 -> 16 O
+67 -> 17 X
+67 -> 17 O
+68 -> 18 X
+68 -> 18 O
+69 -> 19 X
+69 -> 19 O
+70 -> 20 X
+70 -> 20 O
+71 -> 21 X
+71 -> 21 O
