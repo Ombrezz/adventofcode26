@@ -50,7 +50,11 @@ def dfs(graph, starts, weight_layer, dir):
                     queue.append(neighbor)
                     dists[neighbor] = dists[node] + weight(*neighbor, graph, weight_layer, dir)
 
-    elligible_ending_dists = map(lambda d: dists[d] if d[0] == side_length - 1 else 1 + side_length ** 2, dists)
+    elligible_ending_dists = ()
+    if dir:
+        elligible_ending_dists = map(lambda d: dists[d] if d[1] == side_length - 1 else 1 + side_length ** 2, dists)
+    else:
+        elligible_ending_dists = map(lambda d: dists[d] if d[0] == side_length - 1 else 1 + side_length ** 2, dists)    
     return min(elligible_ending_dists)
 
 def analyze(graph, weight_layer, dir):
